@@ -10,6 +10,6 @@ AI Agent skills for the public-facing JEXXXUS stack.
 
 ## Repos in the JEXXXUS console/sync repertoire
 
-`secure.jexxx.us`, `jexxx.us-api`, `jexxx.us-cli`, `blxckchat.jexxx.us`, `mini.blxckchat.jexxx.us`, `jexxx.us-mcp`, `jexxx.us-skills`, `console.jexxx.us` (`cli.jexxx.us` repo).
+`secure.jexxx.us`, `jexxx.us-api`, `jexxx.us-cli`, `blxckchat.jexxx.us`, `mini.blxckchat.jexxx.us`, `jexxx.us-mcp`, `jexxx.us-skills`, `console.jexxx.us`.
 
 See also: [jexxx.us-sync](https://github.com/blxckbooklabs/jexxx.us-sync).
