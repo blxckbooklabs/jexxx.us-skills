@@ -1,6 +1,6 @@
 ---
 name: jexxxus-console
-description: Explain JEXXXUS Console at console.jexxx.us. Use when the user asks where to sign in on the web, create API keys, or find Docs, GitHub, and npm for API, CLI, MCP, and Skills.
+description: Explain JEXXXUS Console at console.jexxx.us. Use when the user asks where to sign in on the web, create API keys, or find Docs and GitHub for API, CLI, MCP, and Skills. npm marks are only for CLI and MCP.
 ---
 
 # JEXXXUS Console
@@ -9,7 +9,7 @@ Docs: https://docs.jexxx.us/console
 
 Site: https://console.jexxx.us. Sign-in is Clerk. The signed-in dxshboard holds API keys and the agent prompt.
 
-Resource order on the landing page and the dxshboard: API, CLI, MCP, Skills, then Docs, then the GitHub and npm marks.
+Resource order on the landing page and the dxshboard: API, CLI, MCP, Skills, then Docs, then the centered GitHub and npm marks. API and Skills cards link GitHub only. CLI and MCP cards also link their npm packages.
 
 - Docs: https://docs.jexxx.us/console
 - API docs: https://docs.jexxx.us/console-api
