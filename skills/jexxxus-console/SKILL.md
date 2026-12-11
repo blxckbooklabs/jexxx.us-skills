@@ -9,7 +9,7 @@ Docs: https://docs.jexxx.us/console
 
 Site: https://console.jexxx.us. Sign-in is Clerk. The signed-in dxshboard holds API keys and the agent prompt.
 
-Resource order on the landing page and the dxshboard: API, CLI, MCP, Skills, then Docs, then the centered GitHub and npm marks. API and Skills cards link GitHub only. CLI and MCP cards also link their npm packages.
+Resource order on the landing page and the dxshboard: API, CLI, MCP, Skills, then Docs, then the centered GitHub and npm marks. API and Skills card titles open GitHub. CLI and MCP card titles open their npm packages. Those two cards still show a GitHub mark.
 
 - Docs: https://docs.jexxx.us/console
 - API docs: https://docs.jexxx.us/console-api
