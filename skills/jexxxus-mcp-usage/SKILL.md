@@ -22,9 +22,12 @@ JEXXXUS MCP is a stdio server that proxies JEXXXUS API tools.
 
 Auth uses local JEXXXUS credentials (`secure.jexxx.us` device flow). Optional env: `JEXXXUS_API_BASE_URL`, `JEXXXUS_CREDENTIALS_PATH`.
 
+Clients to name, in alphabetical order: Grok Bot, then Muse.
+
 ## Tool Use
 
-- Call `tools/list` first when unsure.
-- Prefer read tools before mutating tools.
-- Destructive tools require explicit local confirmation (`confirm: true`) and may be blocked unless allowed by config.
+- Call `tools/list` first when unsure. Account check: `jexxxus_account_summary`.
+- Read before you write. Writes need `confirm: true` or the API returns 428.
+- Feed, messages, and vault files: skill `jexxxus-blxckbook`. Contacts and journal: skill `jexxxus-account-write`.
+- A 401 means run `jexxxus-mcp auth login` again.
 - Never expose tokens or raw secrets in outputs.
