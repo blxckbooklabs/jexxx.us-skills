@@ -11,6 +11,6 @@ Package `@jexxxus/cli`, command `jexxxus`. Install with `npm install -g @jexxxus
 
 - `jexxxus auth login` then approve at https://secure.jexxx.us/auth/cli
 - `jexxxus auth status`
-- Bare `jexxxus` opens the terminal agent. That agent is the only BYOK surface. BLXCKCHAT Full UI and Mini use Grok and Venice for Devotee members.
+- Bare `jexxxus` opens the terminal agent. That agent is the only BYOK surface. BLXCKCHAT Full UI and Mini use Grok, Venice, and Abliteration for Devotee members.
 
 The same account tools are available over MCP. Prefer MCP when the client is Grok Bot or Muse. Do not print `~/.jexxxus/credentials.json`.
