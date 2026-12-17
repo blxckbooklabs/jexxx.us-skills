@@ -12,6 +12,7 @@ Sign in first (`jexxxus-auth-setup`). Read with `account_query` or `jexxxus_acco
 Tools, all scoped to the signed-in user:
 
 - Contacts: `add_contact`, `update_contact`, `delete_contact`, `update_contact_context`, `upload_contact_markdown`
+- Call summaries: `generate_call_summary` (generates & saves AI summaries for pending BLXCKBOOK / NXT call transcripts; optional `contactName`, `transcriptId`, `limit`, `regenerate`; non-destructive)
 - Journal: `add_journal_entry`, `update_journal_entry`, `delete_journal_entry`
 - Events and dates: `manage_contact_event`, `manage_date_invite`, `add_timeline_event`
 - Playlists: `manage_playlist`
